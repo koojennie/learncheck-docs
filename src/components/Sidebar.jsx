@@ -16,7 +16,7 @@ const Sidebar = ({ dark, toggleDark }) => {
         >
           {" "}
           <h2 className="text-xl font-bold mb-4 dark:text-white">
-            🔥 API Docs
+            API Docs
           </h2>
           <p className="text-sm text-gray-600 dark:text-gray-300 mb-2">
             Base URL:
