@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #2d3f51;
+  --color-background: #3f3f46; /* bg komponen interaktif dicoding */
+  --color-fillbg: #27272a; /* bg fill komponen interaktif dicoding */
+  --color-secondary: #facc15;
+  --color-primbutton: #11c5c6; /* primary dicoding button color */
+  --color-primbuttonhov: #0b8f90;
+  --color-secbuttonhov: #37374a; /* secondary dicoding button color */
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+}
