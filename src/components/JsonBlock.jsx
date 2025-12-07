@@ -26,7 +26,7 @@ export const JsonBlock = ({ json, maxLines = 12 }) => {
           absolute top-2 right-2 p-2 rounded-md text-white
           bg-primary dark:bg-primbutton
           hover:bg-fillbg dark:hover:bg-primbuttonhov
-          opacity-70 group-hover:opacity-100
+          opacity-70 group-hover:opacity-100 cursor-pointer
         "
       >
         {copied ? (
