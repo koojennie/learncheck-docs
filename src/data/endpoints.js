@@ -3,7 +3,7 @@ export const apiSections = [
     title: "Health",
     endpoints: [
       {
-        method: "POST",
+        method: "GET",
         url: "/health",
         description: "Check server availability and basic configuration.",
         body: {},
